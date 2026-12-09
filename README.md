@@ -1,4 +1,4 @@
-﻿# Bloc & Bestioles
+# PCR Craft
 
 Jeu de cubes et de bestioles à capturer, pour les enfants. Il se joue directement dans le navigateur (PC, tablette, téléphone).
 
